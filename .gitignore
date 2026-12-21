@@ -1,0 +1,21 @@
+# datasets and dataset-derived images (academic licences, not redistributable)
+data/
+peek/
+samples/
+results/audit/
+modal-out/eval_test/*.jpg
+results/hixray_preds.jsonl
+
+# model weights (too big for git; share via Releases if needed)
+*.pt
+*.onnx
+kaggle-model/
+
+# logs and scratch
+*.log
+*_log.txt
+cur_log.txt
+full_cur.txt
+modal-peek/
+__pycache__/
+.env*

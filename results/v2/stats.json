@@ -1,0 +1,77 @@
+{
+ "train": {
+  "images": 35000,
+  "empty_images": 271,
+  "from_pidray": 20000,
+  "from_hixray": 15000,
+  "instances": {
+   "firearm": 3034,
+   "ammunition": 2353,
+   "knife": 4492,
+   "flammable": 8630,
+   "tool_weapon": 5995,
+   "powerbank": 8642,
+   "phone": 17903,
+   "laptop_tablet": 5001,
+   "liquid_cosmetic": 4314
+  }
+ },
+ "val": {
+  "images": 2000,
+  "empty_images": 30,
+  "from_pidray": 1000,
+  "from_hixray": 1000,
+  "instances": {
+   "firearm": 85,
+   "ammunition": 65,
+   "knife": 117,
+   "flammable": 221,
+   "tool_weapon": 629,
+   "powerbank": 585,
+   "phone": 1152,
+   "laptop_tablet": 337,
+   "liquid_cosmetic": 292
+  }
+ },
+ "test_pid": {
+  "images": 4768,
+  "empty_images": 175,
+  "from_pidray": 4768,
+  "from_hixray": 0,
+  "instances": {
+   "firearm": 341,
+   "ammunition": 299,
+   "knife": 540,
+   "flammable": 1046,
+   "tool_weapon": 2961,
+   "powerbank": 794,
+   "phone": 0,
+   "laptop_tablet": 0,
+   "liquid_cosmetic": 0
+  }
+ },
+ "test_hix": {
+  "images": 8069,
+  "empty_images": 0,
+  "from_pidray": 0,
+  "from_hixray": 8069,
+  "instances": {
+   "firearm": 0,
+   "ammunition": 0,
+   "knife": 0,
+   "flammable": 155,
+   "tool_weapon": 0,
+   "powerbank": 3654,
+   "phone": 9479,
+   "laptop_tablet": 2656,
+   "liquid_cosmetic": 2309
+  }
+ },
+ "pseudo_labels_added": {
+  "knife": 20,
+  "firearm": 2,
+  "tool_weapon": 3,
+  "ammunition": 1
+ },
+ "pseudo_dropped_overlap": 3
+}

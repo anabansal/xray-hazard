@@ -1,0 +1,154 @@
+{
+ "images_scored": 2000,
+ "notes": [
+  "HiXray-only labels: firearm/ammunition/knife/tool_weapon alarms cannot be verified without looking.",
+  "legal_only images deliberately contain electronics: hard-negative rate, not a normal-bag false-alarm rate.",
+  "flammable on Cosmetic is 'debatable' (aerosols); powerbank on phone/tablet/laptop reported separately."
+ ],
+ "hazard_images": 781,
+ "legal_only_images": 1219,
+ "by_threshold": {
+  "0.25": {
+   "hazard_box_recall_strict": {
+    "powerbank": 0.832,
+    "flammable": 0.308
+   },
+   "hazard_boxes": {
+    "powerbank": 877,
+    "flammable": 39
+   },
+   "hazard_image_detect_strict": 0.855,
+   "hazard_image_detect_lenient_any_alarm": 0.901,
+   "legal_only_any_alarm_rate": 0.172,
+   "legal_only_clear_false_alarm_rate": 0.04,
+   "legal_only_alarms_by_predicted_class": {
+    "flammable": 59,
+    "powerbank": 125,
+    "knife": 27
+   },
+   "legal_items_x_predicted_class(images)": {
+    "Mobile_Phone": {
+     "flammable": 48,
+     "powerbank": 115,
+     "knife": 19
+    },
+    "Tablet": {
+     "powerbank": 18,
+     "flammable": 3
+    },
+    "Laptop": {
+     "powerbank": 34,
+     "knife": 4,
+     "flammable": 6
+    },
+    "Cosmetic": {
+     "powerbank": 18,
+     "flammable": 14,
+     "knife": 9
+    },
+    "Water": {
+     "powerbank": 7,
+     "flammable": 2
+    }
+   },
+   "legal_item_image_counts": {
+    "Mobile_Phone": 980,
+    "Cosmetic": 231,
+    "Tablet": 121,
+    "Laptop": 245,
+    "Water": 71
+   }
+  },
+  "0.5": {
+   "hazard_box_recall_strict": {
+    "powerbank": 0.751,
+    "flammable": 0.231
+   },
+   "hazard_boxes": {
+    "powerbank": 877,
+    "flammable": 39
+   },
+   "hazard_image_detect_strict": 0.785,
+   "hazard_image_detect_lenient_any_alarm": 0.808,
+   "legal_only_any_alarm_rate": 0.053,
+   "legal_only_clear_false_alarm_rate": 0.007,
+   "legal_only_alarms_by_predicted_class": {
+    "powerbank": 52,
+    "knife": 4,
+    "flammable": 8
+   },
+   "legal_items_x_predicted_class(images)": {
+    "Tablet": {
+     "powerbank": 8
+    },
+    "Mobile_Phone": {
+     "powerbank": 47,
+     "knife": 4,
+     "flammable": 7
+    },
+    "Laptop": {
+     "powerbank": 17,
+     "knife": 1
+    },
+    "Water": {
+     "powerbank": 3,
+     "flammable": 1
+    },
+    "Cosmetic": {
+     "powerbank": 6,
+     "flammable": 2
+    }
+   },
+   "legal_item_image_counts": {
+    "Mobile_Phone": 980,
+    "Cosmetic": 231,
+    "Tablet": 121,
+    "Laptop": 245,
+    "Water": 71
+   }
+  },
+  "0.7": {
+   "hazard_box_recall_strict": {
+    "powerbank": 0.603,
+    "flammable": 0.103
+   },
+   "hazard_boxes": {
+    "powerbank": 877,
+    "flammable": 39
+   },
+   "hazard_image_detect_strict": 0.647,
+   "hazard_image_detect_lenient_any_alarm": 0.653,
+   "legal_only_any_alarm_rate": 0.014,
+   "legal_only_clear_false_alarm_rate": 0.001,
+   "legal_only_alarms_by_predicted_class": {
+    "powerbank": 16,
+    "knife": 1
+   },
+   "legal_items_x_predicted_class(images)": {
+    "Mobile_Phone": {
+     "powerbank": 14,
+     "knife": 1
+    },
+    "Laptop": {
+     "powerbank": 7
+    },
+    "Water": {
+     "powerbank": 1
+    },
+    "Cosmetic": {
+     "powerbank": 1
+    },
+    "Tablet": {
+     "powerbank": 1
+    }
+   },
+   "legal_item_image_counts": {
+    "Mobile_Phone": 980,
+    "Cosmetic": 231,
+    "Tablet": 121,
+    "Laptop": 245,
+    "Water": 71
+   }
+  }
+ }
+}
