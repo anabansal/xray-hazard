@@ -2,6 +2,14 @@
 
 A prototype AI layer for X-ray baggage scanners, aimed first at railways and metros, where most scanners have no automatic threat detection. A small box reads the scanner's monitor feed and marks threats on the moving belt image as they pass. The model is a YOLO11s detector fine-tuned on four public X-ray datasets. It raises an **ALARM** for weapons, a **CHECK** for tools, and recognises common safe items so they don't set it off.
 
+## Demo film
+
+[![Watch the SENTINEL AI demo film](docs/media/sentinel_ai_film.jpg)](docs/media/sentinel_ai_film.mp4)
+
+*Click to watch (55 s, with sound). SENTINEL AI is the product concept built on this prototype. Every box, score and alert is recorded v3 output on the simulated belt below; bottle_can boxes are hidden because the model draws many false ones on dense bags. The opening station scene is 3D, and the operator dashboard is a concept, not part of this repo. [Credits](docs/media/sentinel_ai_film_credits.md).*
+
+## Scanner demo
+
 ![Scanner demo: v3 on a simulated belt](docs/media/scanner_demo_v3.gif)
 
 *v3 on a simulated scanner screen. The bags are held-out PIDray and HiXray test bags the model never trained on, scrolling at belt speed. Full video: [docs/media/scanner_demo_v3.mp4](docs/media/scanner_demo_v3.mp4).*
