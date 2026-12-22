@@ -19,3 +19,17 @@ full_cur.txt
 modal-peek/
 __pycache__/
 .env*
+results/audit_sixray/
+results/stream/
+stream_log/
+*.mp4
+!docs/media/*.mp4
+
+# scratch from Modal runs
+*_log*.txt
+ft_call_id.txt
+modal-out-v3/l.txt
+
+# SIXray (unseen-scanner) experiments: kept out of this repo
+results/sixray_*
+jobs/realworld/eval_sixray_*.py

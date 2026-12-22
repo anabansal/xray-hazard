@@ -1,0 +1,106 @@
+{
+ "val": {
+  "classes_scored": [
+   "ammunition",
+   "bottle_can",
+   "gun",
+   "hammer",
+   "knife",
+   "laptop_tablet",
+   "phone",
+   "pliers",
+   "powerbank",
+   "scissors",
+   "umbrella",
+   "wrench"
+  ],
+  "mAP50": 0.9028788194999421,
+  "mAP50-95": 0.7462037456690237,
+  "per_class_mAP50": {
+   "gun": 1.0,
+   "ammunition": 0.985,
+   "knife": 0.978,
+   "scissors": 0.99,
+   "pliers": 0.999,
+   "wrench": 1.0,
+   "hammer": 0.988,
+   "powerbank": 0.967,
+   "phone": 0.962,
+   "laptop_tablet": 0.954,
+   "umbrella": 0.352,
+   "bottle_can": 0.66
+  }
+ },
+ "test_pid": {
+  "classes_scored": [
+   "ammunition",
+   "gun",
+   "hammer",
+   "knife",
+   "pliers",
+   "powerbank",
+   "scissors",
+   "wrench"
+  ],
+  "mAP50": 0.9811605949108793,
+  "mAP50-95": 0.8697849424893391,
+  "per_class_mAP50": {
+   "gun": 0.994,
+   "ammunition": 0.966,
+   "knife": 0.958,
+   "scissors": 0.979,
+   "pliers": 0.997,
+   "wrench": 0.995,
+   "hammer": 0.989,
+   "powerbank": 0.97
+  }
+ },
+ "test_hix": {
+  "classes_scored": [
+   "bottle_can",
+   "laptop_tablet",
+   "phone",
+   "powerbank"
+  ],
+  "mAP50": 0.8867235529574926,
+  "mAP50-95": 0.568639145080491,
+  "per_class_mAP50": {
+   "powerbank": 0.956,
+   "phone": 0.972,
+   "laptop_tablet": 0.973,
+   "bottle_can": 0.646
+  }
+ },
+ "test_ld": {
+  "classes_scored": [
+   "bottle_can",
+   "laptop_tablet",
+   "phone",
+   "powerbank",
+   "umbrella"
+  ],
+  "mAP50": 0.8501849878460229,
+  "mAP50-95": 0.5291060977876743,
+  "per_class_mAP50": {
+   "powerbank": 0.957,
+   "phone": 0.951,
+   "laptop_tablet": 0.966,
+   "umbrella": 0.79,
+   "bottle_can": 0.587
+  }
+ },
+ "test_clc": {
+  "classes_scored": [
+   "bottle_can",
+   "knife",
+   "scissors"
+  ],
+  "mAP50": 0.875673597700006,
+  "mAP50-95": 0.7411763921288541,
+  "per_class_mAP50": {
+   "knife": 0.869,
+   "scissors": 0.842,
+   "bottle_can": 0.917
+  }
+ }
+}

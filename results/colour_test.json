@@ -1,0 +1,56 @@
+{
+ "firearm": {
+  "items": 18,
+  "original": 1.0,
+  "grey": 0.94,
+  "hue-swap": 1.0
+ },
+ "ammunition": {
+  "items": 14,
+  "original": 0.93,
+  "grey": 0.86,
+  "hue-swap": 0.86
+ },
+ "knife": {
+  "items": 17,
+  "original": 0.94,
+  "grey": 0.76,
+  "hue-swap": 0.94
+ },
+ "flammable": {
+  "items": 13,
+  "original": 0.31,
+  "grey": 0.31,
+  "hue-swap": 0.15
+ },
+ "tool_weapon": {
+  "items": 19,
+  "original": 0.95,
+  "grey": 0.95,
+  "hue-swap": 0.95
+ },
+ "powerbank": {
+  "items": 65,
+  "original": 0.86,
+  "grey": 0.57,
+  "hue-swap": 0.03
+ },
+ "phone": {
+  "items": 175,
+  "original": 0.93,
+  "grey": 0.01,
+  "hue-swap": 0.01
+ },
+ "laptop_tablet": {
+  "items": 50,
+  "original": 1.0,
+  "grey": 0.02,
+  "hue-swap": 0.1
+ },
+ "liquid_cosmetic": {
+  "items": 36,
+  "original": 0.56,
+  "grey": 0.0,
+  "hue-swap": 0.06
+ }
+}
