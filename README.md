@@ -122,7 +122,7 @@ python stream/belt_sim.py --list <bags.json> --out belt.mp4        # build a sim
 python stream/run_stream.py --source belt.mp4 --roi 0,40,1280,640 --save belt_annotated.mp4
 ```
 
-It needs only `onnxruntime`, `opencv-python` and `numpy`, with no PyTorch. The default model is `modal-out-v3/hazard_v3.onnx`.
+It needs only `onnxruntime`, `opencv-python` and `numpy`, with no PyTorch. Download the model from the [v3 release](https://github.com/anabansal/xray-hazard/releases/tag/v3) and put it at `modal-out-v3/hazard_v3.onnx` (the default path).
 
 ## Earlier versions
 
@@ -167,6 +167,6 @@ modal run --detach modal_v3.py::train   # A10G: train, test per dataset, export 
 ## Data and licences
 
 - **Datasets:** PIDray, HiXray, LDXray and CLCXray (Kaggle mirrors). Most are academic or non-commercial; LDXray's mirror is Apache-2.0.
-- **Not in this repo:** the datasets and the trained weights.
+- **Not in this repo:** the datasets. The trained v3 model is attached to the v3 release.
 - **Before making this repo public:** the example images, demo video and GIF in `docs/` are made from these datasets, so check their licences.
 - **Ultralytics YOLO is AGPL-3.0.** A commercial product needs an Ultralytics licence, or a switch to an Apache-licensed detector such as RF-DETR or YOLOX.
